@@ -1,0 +1,15 @@
+ #game {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    background: #eee;
+    margin: 50px auto; 
+}
+
+.target { position: absolute;
+    width: 50px;
+    height: 50px;
+    background: red;
+    border-radius: 50%;
+    cursor: pointer; 
+}
